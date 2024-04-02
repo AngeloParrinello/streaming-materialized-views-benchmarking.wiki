@@ -8,7 +8,7 @@
 
 ## Read data from Kafka topics and outputs it to standard output
 - Be sure that an installation of Kafka CLI is correctly installed and the containers are up
-- Go to the folder of your installation and then to the `bin` folder (or add the path to the _PATH_ environment vari)
+- Go to the folder of your installation and then to the `bin` folder (or add the path to the _PATH_ environment)
 - `kafka-console-consumer --bootstrap-server localhost:29092 --topic bids --from-beginning`  in order to see the messages contained in the topic named `bids`. Switch to a different topic between `bids, people and auctions`
 
 ## See Kafka data on IntelliJ Idea
